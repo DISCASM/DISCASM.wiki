@@ -1,6 +1,6 @@
 # DISCASM: Discordant and Unmapped Read De novo Transcriptome Assembly
 
-DISCASM aims to extract reads that map to reference genomes in a discordant fashion and optionally include reads that do not map to the genome at all, and perform a de novo transcriptome assembly of these reads.  DISCASM relies on the output from STAR (as run via [STAR-Fusion](http://star-fusion.github.io)), and supports de novo transcriptome assembly using Trinity or Oases.
+DISCASM is a component of the [Trinity Cancer Transcriptome Analysis Toolkit (CTAT)](https://github.com/NCIP/Trinity_CTAT/wiki). DISCASM aims to extract reads that map to reference genomes in a discordant fashion and optionally include reads that do not map to the genome at all, and perform a de novo transcriptome assembly of these reads.  DISCASM relies on the output from STAR (as run via [STAR-Fusion](http://star-fusion.github.io)), and supports de novo transcriptome assembly using Trinity or Oases.
 
 ## Running DISCASM
 
