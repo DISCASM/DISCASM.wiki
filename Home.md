@@ -2,6 +2,12 @@
 
 DISCASM is a component of the [Trinity Cancer Transcriptome Analysis Toolkit (CTAT)](https://github.com/NCIP/Trinity_CTAT/wiki). DISCASM aims to extract reads that map to reference genomes in a discordant fashion and optionally include reads that do not map to the genome at all, and perform a de novo transcriptome assembly of these reads.  DISCASM relies on the output from STAR (as run via [STAR-Fusion](http://star-fusion.github.io)), and supports de novo transcriptome assembly using Trinity or Oases.
 
+## 3 ways to get started:
+1. git clone https://github.com/DISCASM/DISCASM.git
+2. [Conda installation](https://github.com/DISCASM/DISCASM/wiki/Conda-installation)
+3. [Galaxy toolshed installation of the tool](https://github.com/DISCASM/DISCASM/wiki/Galaxy-toolshed-installation-of-the-tool)
+4. Run this tool via our [Trinity CTAT Galaxy Portal](https://galaxy.ncgas-trinity.indiana.edu).
+
 ## Running DISCASM
 
 To run DISCASM, you must have the following tools installed:
