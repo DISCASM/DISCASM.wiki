@@ -8,6 +8,7 @@
 4. Run Galaxy:
     `sh run.sh`
 5. Register and login with your admin email id used in config/galaxy.yml as below:
+![Register](imgs/register.png)
 6. Go to the Admin tab on the top panel
 7. Select Install new tools and select Galaxy Tool Shed
 8. Search for ctat_discasm and install it
